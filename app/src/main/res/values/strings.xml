@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TaskMaster</string>
+    <string name="notification_channel_name">Task Reminders</string>
+    <string name="notification_channel_description">Notifications for scheduled task reminders and due dates</string>
+</resources>

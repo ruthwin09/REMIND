@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.6"
+        android:scaleY="0.6"
+        android:translateX="21.6"
+        android:translateY="21.6">
+        <!-- Clipboard frame -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M76,20h-8.3c-1.8,-5.8 -7.2,-10 -13.7,-10s-11.9,4.2 -13.7,10H32c-5.5,0 -10,4.5 -10,10v60c0,5.5 4.5,10 10,10h44c5.5,0 10,-4.5 10,-10V30c0,-5.5 -4.5,-10 -10,-10zM54,16c2.8,0 5,2.2 5,5s-2.2,5 -5,5 -5,-2.2 -5,-5 2.2,-5 5,-5zM78,90H30V28h10v6c0,2.2 1.8,4 4,4h20c2.2,0 4,-1.8 4,-4v-6h10v62z" />
+        <!-- Checkmark inside -->
+        <path
+            android:fillColor="#10B981"
+            android:pathData="M48.2,64.6l-8.6,-8.6c-1.6,-1.6 -4.1,-1.6 -5.7,0 -1.6,1.6 -1.6,4.1 0,5.7l11.4,11.4c1.6,1.6 4.1,1.6 5.7,0l22.6,-22.6c1.6,-1.6 1.6,-4.1 0,-5.7 -1.6,-1.6 -4.1,-1.6 -5.7,0L48.2,64.6z" />
+    </group>
+</vector>
